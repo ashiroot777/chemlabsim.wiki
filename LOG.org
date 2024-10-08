@@ -1,5 +1,0 @@
-# 7/10/2024
-*** * Created github accounts and a project repository. 
-*** * Linked the repository to visual studio code and learnt how to commit and sync changes to the github repository.
-
-
